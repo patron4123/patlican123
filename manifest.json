@@ -219,6 +219,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "siyahfilm",
+      "name": "SiyahFilm",
+      "description": "siyahfilmizle.vip — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/siyahfilm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=siyahfilmizle.vip&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "taraftarium724tv",
       "name": "PATLICANTV",
       "description": "taraftarium724.tv — Pêvek ile üretildi",

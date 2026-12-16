@@ -20,6 +20,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **İnatTv** — https://inattvhd1.pro
 - **MahsunDizi** — https://mahsundizi10.com
 - **RoketDizi** — https://roketdizi.life
+- **SiyahFilm** — https://siyahfilmizle.vip
 - **PATLICANTV** — https://taraftarium724.tv
 - **Trdiziizle** — https://www.trdiziizle.tv
 

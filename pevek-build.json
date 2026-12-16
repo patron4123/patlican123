@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T13:52:26.951Z",
+  "builtAt": "2026-12-16T13:54:05.735Z",
   "repo": "patron4123/patlican123",
-  "sites": 12,
+  "sites": 13,
   "bundles": 0,
   "cloudstreamModules": [
     "AsyaWatch",
@@ -14,9 +14,10 @@
     "InatTv",
     "MahsunDizi",
     "RoketDizi",
+    "SiyahFilm",
     "PATLICANTV",
     "Trdiziizle"
   ],
-  "nuvioProviders": 12,
+  "nuvioProviders": 13,
   "errors": []
 }
