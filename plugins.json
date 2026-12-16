@@ -81,6 +81,26 @@
         "name": "DiziGom"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
+        "fileHash": "sha256-947886c2d0aaef9f66d49b30da8ae4f7867a6f4d84703e831017c8608878594a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132352,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziMom",
+        "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/DiziMom.cs3",
+        "name": "DiziMom"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
         "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
         "apiVersion": 1,
@@ -120,6 +140,27 @@
         "description": "FilmAt\u00f6ylesi (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmAtoylesi.cs3",
         "name": "FilmAtoylesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlebabam.live&sz=128",
+        "fileHash": "sha256-5bf9d43e5b8a549e97efe3487b57dc13ef417ee01fa9b9ad648b00c072219afa",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132350,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmIzleBaba",
+        "description": "Film izle Baba (filmizlebabam.live) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmIzleBaba.cs3",
+        "name": "FilmIzleBaba"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
@@ -203,6 +244,27 @@
         "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
         "name": "PATLICANTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
+        "fileHash": "sha256-80ea4aaa0db9c9aea1d0d6cf9ee5931cb53e628cc78ee732c804189796da750f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132563,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Puhutv",
+        "description": "puhutv (puhutv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Puhutv.cs3",
+        "name": "Puhutv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
