@@ -145,23 +145,43 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
-        "fileHash": "sha256-74195c94756c0c80fc5ae9aa03ab6ecd94ad43ad8dc211c0cd981dda5115f292",
+        "fileHash": "sha256-146f1566678173a920173f8b267c9eb45179833e2252a1e947f9e1003d130e48",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132203,
+        "fileSize": 132187,
         "status": 1,
         "language": "tr",
         "authors": [
             "Patl\u0131canTV"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries"
+            "Live"
         ],
-        "version": 12002,
+        "version": 12005,
         "internalName": "PATLICANTV",
         "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
         "name": "PATLICANTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+        "fileHash": "sha256-c767d76f5c92e4736eb7bcb0afd594a07355c3b26cf347c6aa1abea6ce3112e7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132387,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 12002,
+        "internalName": "Trdiziizle",
+        "description": "Trdiziizle (trdiziizle.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Trdiziizle.cs3",
+        "name": "Trdiziizle"
     }
 ]
