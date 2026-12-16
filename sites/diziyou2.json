@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "diziyou2",
-  "name": "Diziyou",
+  "name": "Ddizi",
   "mainUrl": "https://www.ddizi.tel",
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/",

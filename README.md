@@ -11,7 +11,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (8)
 - BeyazElma — https://beyazelma78.com
-- Diziyou — https://www.ddizi.tel
+- Ddizi — https://www.ddizi.tel
 - Diziyou — https://www.diziyou.love
 - FilmAtöylesi — https://infilmizle.com
 - FilmMakinesi — https://filmmakinesi.to
