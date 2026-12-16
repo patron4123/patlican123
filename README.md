@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
-## Siteler (9)
+## Siteler (10)
 - BeyazElma — https://beyazelma78.com
 - Ddizi — https://www.ddizi.tel
 - Diziyou — https://www.diziyou.love
@@ -18,4 +18,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - İnatTv — https://inattvhd1.pro
 - MahsunDizi — https://mahsundizi10.com
 - PATLICANTV — https://taraftarium724.tv
+- RoketDizi — https://roketdizi.life
 - Trdiziizle — https://www.trdiziizle.tv
