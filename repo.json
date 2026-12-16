@@ -1,0 +1,8 @@
+{
+  "name": "PatlıcanTV",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/patron4123/patlican123/builds/plugins.json"
+  ]
+}

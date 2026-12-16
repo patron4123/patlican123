@@ -1,0 +1,139 @@
+{
+  "name": "PatlıcanTV",
+  "version": "2026.12.16",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "PatlıcanTV",
+  "scrapers": [
+    {
+      "id": "beyazelma",
+      "name": "BeyazElma",
+      "description": "beyazelma78.com — Pêvek ile üretildi",
+      "version": "12.0.4",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/beyazelma.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmatoylesi",
+      "name": "FilmAtöylesi",
+      "description": "infilmizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmatoylesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmakinesi",
+      "name": "FilmMakinesi",
+      "description": "filmmakinesi.to — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmakinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "inattv",
+      "name": "İnatTv",
+      "description": "inattvhd1.pro — Pêvek ile üretildi",
+      "version": "12.0.4",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/inattv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "mahsundizi",
+      "name": "MahsunDizi",
+      "description": "mahsundizi10.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/mahsundizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "taraftarium724tv",
+      "name": "PATLICANTV",
+      "description": "taraftarium724.tv — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/taraftarium724tv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
