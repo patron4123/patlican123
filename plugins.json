@@ -226,23 +226,24 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhddiziizle.com&sz=128",
-        "fileHash": "sha256-831537f38ab9e0f4b38fdcbdc303beb164576cad74dfd5681a0ba28efea1450a",
+        "fileHash": "sha256-2543fd8c022c717dd4a6c89dcaaa3b619d7804055ddbbb9a68fd8e98c9825d4a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132539,
+        "fileSize": 132505,
         "status": 1,
         "language": "tr",
         "authors": [
             "Patl\u0131canTV"
         ],
         "tvTypes": [
-            "TvSeries"
+            "TvSeries",
+            "Movie"
         ],
-        "version": 12001,
-        "internalName": "FullHDDiziIzle",
-        "description": "Full HD Dizi \u0130zle (fullhddiziizle.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FullHDDiziIzle.cs3",
-        "name": "FullHDDiziIzle"
+        "version": 12003,
+        "internalName": "FullDiziIzle",
+        "description": "FullDizi\u0130zle (fullhddiziizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FullDiziIzle.cs3",
+        "name": "FullDiziIzle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
@@ -265,6 +266,26 @@
         "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatTv.cs3",
         "name": "InatTv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=justintvorg1.run&sz=128",
+        "fileHash": "sha256-a3d13d4ba4a30fad6339a55775a9fd874af7d842d8928865752f6707bd89dd96",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132144,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "JustinTV",
+        "description": "Justin TV (justintvorg1.run) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/JustinTV.cs3",
+        "name": "JustinTV"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
@@ -330,10 +351,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
-        "fileHash": "sha256-34f5896348c932fa46a291d0bbd347006711baa5dd4cd64720d74422fc38e8ce",
+        "fileHash": "sha256-6959104aa1e9da458fccc49d496259d39277cd4a7d70614af1b8ff66917c6dcf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132772,
+        "fileSize": 132788,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -343,11 +364,11 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "Nowtv",
-        "description": "Nowtv (nowtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Nowtv.cs3",
-        "name": "Nowtv"
+        "version": 12002,
+        "internalName": "NowTv",
+        "description": "Now tv (nowtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/NowTv.cs3",
+        "name": "NowTv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
