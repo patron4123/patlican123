@@ -125,5 +125,25 @@
         "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
         "name": "PATLICANTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
+        "fileHash": "sha256-e6b6a4fa1746e58e33ac3837333fabf2e788d9b1512173b82e0d8f3fc5cfa6db",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132313,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "PatlicanTVBeyazElma",
+        "description": "Patl\u0131can TV \u2022 Beyaz Elma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PatlicanTVBeyazElma.cs3",
+        "name": "PatlicanTVBeyazElma"
     }
 ]
