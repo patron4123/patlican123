@@ -1,1 +1,129 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
+        "fileHash": "sha256-6e5b6391992fb17d5eed691535d2181b76e5d960231c113bdb3130a4b25c8e97",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132386,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Live",
+            "TvSeries"
+        ],
+        "version": 12004,
+        "internalName": "BeyazElma",
+        "description": "BeyazElma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/BeyazElma.cs3",
+        "name": "BeyazElma"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+        "fileHash": "sha256-44f095aa8b4598dc078f6ea4a0ec6e294ca017d4653e47378f5f1745e806e0f1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132454,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmAtoylesi",
+        "description": "FilmAt\u00f6ylesi (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmAtoylesi.cs3",
+        "name": "FilmAtoylesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+        "fileHash": "sha256-0d6476f2af0e2a1db2fc068052a472604a7257bcd52fcde934b939567f23d36f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132737,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmMakinesi",
+        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmMakinesi.cs3",
+        "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
+        "fileHash": "sha256-71630c92c14b2ba250df15ed018a5e1968fce1ab8d7f03e6a8e080ad8cb0ba2f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132147,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Live",
+            "TvSeries"
+        ],
+        "version": 12004,
+        "internalName": "InatTv",
+        "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatTv.cs3",
+        "name": "InatTv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
+        "fileHash": "sha256-963e4aa8ebb84e9ddff067c295caa287938a727eff8f1b3097c2f0b3d2a9b148",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132430,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "MahsunDizi",
+        "description": "MahsunDizi (mahsundizi10.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/MahsunDizi.cs3",
+        "name": "MahsunDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
+        "fileHash": "sha256-74195c94756c0c80fc5ae9aa03ab6ecd94ad43ad8dc211c0cd981dda5115f292",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132203,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "PATLICANTV",
+        "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
+        "name": "PATLICANTV"
+    }
+]
