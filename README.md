@@ -1,2 +1,18 @@
-# patlican123
-Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+# PatlıcanTV
+
+Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
+
+## CloudStream
+- Depo: `https://raw.githubusercontent.com/patron4123/patlican123/builds/repo.json`
+- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/patron4123/patlican123/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/patron4123/patlican123/builds/repo.json)
+
+## Nuvio
+- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
+
+## Siteler (6)
+- BeyazElma — https://beyazelma78.com
+- FilmAtöylesi — https://infilmizle.com
+- FilmMakinesi — https://filmmakinesi.to
+- İnatTv — https://inattvhd1.pro
+- MahsunDizi — https://mahsundizi10.com
+- PATLICANTV — https://taraftarium724.tv

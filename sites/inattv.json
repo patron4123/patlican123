@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "inattv",
+  "name": "İnatTv",
+  "mainUrl": "https://inattvhd1.pro",
+  "lang": "tr",
+  "types": ["Movie", "Live", "TvSeries"],
+  "iconUrl": "",
+  "version": 4,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/",
+    "method": "GET",
+    "body": null,
+    "item": "a.Diger.eventClick",
+    "title": "img@alt || a@text || @text",
+    "href": "@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "meta[property=og:title]@content || title@text",
+    "poster": null,
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "a.Diger.eventClick",
+      "title": "img@alt || a@text || @text",
+      "href": "@href",
+      "poster": "img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}
