@@ -20,6 +20,26 @@
         "name": "BeyazElma"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+        "fileHash": "sha256-404df960d2a9fdbbaaa0546ec388cb2dd7c98b2d4853412c8ae9b0170313a5d3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132378,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "Ddizi",
+        "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Ddizi.cs3",
+        "name": "Ddizi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
         "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
         "apiVersion": 1,
