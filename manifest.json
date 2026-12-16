@@ -70,6 +70,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "diziboxizle",
+      "name": "Dizibox İzle",
+      "description": "diziboxizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziboxizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizigom",
       "name": "diziGom",
       "description": "dizigom2.biz — Pêvek ile üretildi",
@@ -220,6 +241,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "fullhddiziizle",
+      "name": "Full HD Dizi İzle",
+      "description": "fullhddiziizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/fullhddiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhddiziizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "inattv",
       "name": "İnatTv",
       "description": "inattvhd1.pro — Pêvek ile üretildi",
@@ -307,6 +349,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "nowtv",
+      "name": "Nowtv",
+      "description": "nowtv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nowtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "puhutv",
       "name": "puhutv",
       "description": "puhutv.com — Pêvek ile üretildi",
@@ -350,6 +414,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "showtv",
+      "name": "Show TV",
+      "description": "showtv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/showtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=showtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "siyahfilm",
       "name": "SiyahFilm",
       "description": "siyahfilmizle.vip — Pêvek ile üretildi",
@@ -362,6 +447,28 @@
       "filename": "providers/siyahfilm.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=siyahfilmizle.vip&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "startv",
+      "name": "StarTv",
+      "description": "startv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/startv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=startv.com.tr&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -405,6 +512,27 @@
       "filename": "providers/trdiziizle.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tvdizilertv",
+      "name": "TvDiziler.tv",
+      "description": "tvdiziler.tv — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/tvdizilertv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=128",
       "contentLanguage": [
         "tr"
       ],
