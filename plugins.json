@@ -1,21 +1,19 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
-        "fileHash": "sha256-6e5b6391992fb17d5eed691535d2181b76e5d960231c113bdb3130a4b25c8e97",
+        "fileHash": "sha256-2ec87e698016d69c38814650cfccda60a7002c47aa28854b3d64d4651245de45",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132386,
+        "fileSize": 132385,
         "status": 1,
         "language": "tr",
         "authors": [
             "Patl\u0131canTV"
         ],
         "tvTypes": [
-            "Movie",
-            "Live",
-            "TvSeries"
+            "Live"
         ],
-        "version": 12004,
+        "version": 12006,
         "internalName": "BeyazElma",
         "description": "BeyazElma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/BeyazElma.cs3",
