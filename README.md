@@ -17,6 +17,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **FilmMakinesi** — https://filmmakinesi.to
 - **İnatTv** — https://inattvhd1.pro
 - **MahsunDizi** — https://mahsundizi10.com
+- **RoketDizi** — https://roketdizi.life
 - **PATLICANTV** — https://taraftarium724.tv
 - **Trdiziizle** — https://www.trdiziizle.tv
 

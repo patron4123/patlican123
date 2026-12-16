@@ -155,6 +155,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "roketdizi",
+      "name": "RoketDizi",
+      "description": "roketdizi.life — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/roketdizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "taraftarium724tv",
       "name": "PATLICANTV",
       "description": "taraftarium724.tv — Pêvek ile üretildi",
