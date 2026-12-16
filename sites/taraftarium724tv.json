@@ -4,9 +4,9 @@
   "name": "PATLICANTV",
   "mainUrl": "https://taraftarium724.tv",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Live"],
   "iconUrl": "",
-  "version": 2,
+  "version": 5,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
