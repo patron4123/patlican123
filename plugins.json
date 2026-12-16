@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
+        "fileHash": "sha256-4bc0afd8c2be8b7d74dec940d6d34bbe7ddf368df58e7b1c7599cd223f17257a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132398,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "AsyaWatch",
+        "description": "AsyaWatch (asyawatch.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/AsyaWatch.cs3",
+        "name": "AsyaWatch"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
         "fileHash": "sha256-2ec87e698016d69c38814650cfccda60a7002c47aa28854b3d64d4651245de45",
         "apiVersion": 1,
@@ -38,6 +59,26 @@
         "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Ddizi.cs3",
         "name": "Ddizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom2.biz&sz=128",
+        "fileHash": "sha256-7fa3ad6df9c6b230d546dfdf298c7013c99b5b475f2db1b4852020a2efd60175",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132293,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziGom",
+        "description": "diziGom (dizigom2.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/DiziGom.cs3",
+        "name": "DiziGom"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
@@ -165,20 +206,19 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
-        "fileHash": "sha256-43309b0bd4ecfae0cc71059fb6a89c78883f0563d9a4595f23efc5bd563ab4cb",
+        "fileHash": "sha256-fa3daa5dec797db60c9ddf7b764bb53bb402102e7edccd7a2fb5a6d0c29b7e79",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132319,
+        "fileSize": 132330,
         "status": 1,
         "language": "tr",
         "authors": [
             "Patl\u0131canTV"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Movie"
+            "TvSeries"
         ],
-        "version": 12002,
+        "version": 12004,
         "internalName": "RoketDizi",
         "description": "RoketDizi (roketdizi.life) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RoketDizi.cs3",
