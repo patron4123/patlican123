@@ -8,10 +8,9 @@
       "id": "beyazelma",
       "name": "BeyazElma",
       "description": "beyazelma78.com — Pêvek ile üretildi",
-      "version": "12.0.4",
+      "version": "12.0.6",
       "author": "PatlıcanTV",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
       "filename": "providers/beyazelma.js",
