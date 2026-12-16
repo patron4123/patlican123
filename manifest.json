@@ -26,6 +26,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "diziyou",
+      "name": "Diziyou",
+      "description": "diziyou.love — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziyou.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "filmatoylesi",
       "name": "FilmAtöylesi",
       "description": "infilmizle.com — Pêvek ile üretildi",

@@ -11,10 +11,10 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 
 ## Siteler
 - **BeyazElma** — https://beyazelma78.com
+- **Diziyou** — https://www.diziyou.love
 - **FilmAtöylesi** — https://infilmizle.com
 - **FilmMakinesi** — https://filmmakinesi.to
 - **İnatTv** — https://inattvhd1.pro
 - **MahsunDizi** — https://mahsundizi10.com
-- **Patlıcan TV • Beyaz Elma** — https://beyazelma78.com
 - **PATLICANTV** — https://taraftarium724.tv
 
