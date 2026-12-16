@@ -9,8 +9,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
-## Siteler (16)
+## Siteler (17)
 - AsyaWatch — https://asyawatch.com
+- ATV — https://www.atv.com.tr
 - BeyazElma — https://beyazelma78.com
 - Ddizi — https://www.ddizi.tel
 - diziGom — https://dizigom2.biz
