@@ -248,6 +248,27 @@
         "name": "KanalD"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kick.com&sz=128",
+        "fileHash": "sha256-a52aa03c14d4f59a0e08ee737b6dcbb0827a505df0faa83a28eaf7759090672b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132504,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "KICK",
+        "description": "KICK (kick.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/KICK.cs3",
+        "name": "KICK"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
         "fileHash": "sha256-963e4aa8ebb84e9ddff067c295caa287938a727eff8f1b3097c2f0b3d2a9b148",
         "apiVersion": 1,
