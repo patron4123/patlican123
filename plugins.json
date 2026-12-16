@@ -21,6 +21,27 @@
         "name": "AsyaWatch"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+        "fileHash": "sha256-54e565abf02ef3765171cfffd2ba84b3a62d5081cba204113159433812a61fef",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132494,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "ATV",
+        "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/ATV.cs3",
+        "name": "ATV"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
         "fileHash": "sha256-2ec87e698016d69c38814650cfccda60a7002c47aa28854b3d64d4651245de45",
         "apiVersion": 1,
@@ -204,6 +225,27 @@
         "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatTv.cs3",
         "name": "InatTv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
+        "fileHash": "sha256-bd228aa6f9cb01a34b5eda1cfe137ae4f2ff3250d1d46617f719dfa8d9c9ac55",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132696,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "KanalD",
+        "description": "Kanal D (kanald.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/KanalD.cs3",
+        "name": "KanalD"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
