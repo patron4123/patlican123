@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "puhutv",
+  "name": "puhutv",
+  "mainUrl": "https://puhutv.com",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/ || {mainUrl}/dizi || {mainUrl}/yasam || {mainUrl}/uzak-dogu-ruzgari || {mainUrl}/yerli-diziler || {mainUrl}/puhutv-orijinal",
+    "method": "GET",
+    "body": null,
+    "item": "div.swiper-slide",
+    "title": "[class*=name]@text || img@alt || a@text",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "ÖNE ÇIKANLAR",
+      "url": "{mainUrl}/",
+      "item": "div.BGqzL div.swiper-slide"
+    },
+    {
+      "name": "Diziler",
+      "url": "{mainUrl}/dizi",
+      "item": null
+    },
+    {
+      "name": "Yaşam",
+      "url": "{mainUrl}/yasam",
+      "item": null
+    },
+    {
+      "name": "Uzak Doğu Belgeseller",
+      "url": "{mainUrl}/uzak-dogu-ruzgari",
+      "item": null
+    },
+    {
+      "name": "Yerli Diziler",
+      "url": "{mainUrl}/yerli-diziler",
+      "item": null
+    },
+    {
+      "name": "puhutv Orijinal",
+      "url": "{mainUrl}/puhutv-orijinal",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": {
+      "item": "div.jMMuci a",
+      "href": "@href",
+      "name": "@text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": null
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": "{mainUrl}/canli-tv"
+}

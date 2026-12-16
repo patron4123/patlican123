@@ -9,17 +9,20 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
-## Siteler (13)
+## Siteler (16)
 - AsyaWatch — https://asyawatch.com
 - BeyazElma — https://beyazelma78.com
 - Ddizi — https://www.ddizi.tel
 - diziGom — https://dizigom2.biz
+- DiziMom — https://ddizimom.biz
 - Diziyou — https://www.diziyou.love
+- Film izle Baba — https://filmizlebabam.live
 - FilmAtöylesi — https://infilmizle.com
 - FilmMakinesi — https://filmmakinesi.to
 - İnatTv — https://inattvhd1.pro
 - MahsunDizi — https://mahsundizi10.com
 - PATLICANTV — https://taraftarium724.tv
+- puhutv — https://puhutv.com
 - RoketDizi — https://roketdizi.life
 - SiyahFilm — https://siyahfilmizle.vip
 - Trdiziizle — https://www.trdiziizle.tv
