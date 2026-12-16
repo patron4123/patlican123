@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "kick",
+  "name": "KICK",
+  "mainUrl": "https://kick.com",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/",
+    "method": "GET",
+    "body": null,
+    "item": "div.overflow-auto.relative.rounded-b-lg ol > li",
+    "title": "a@text || @text",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "Bu haftanın en çok hediye verenleri",
+      "url": "{mainUrl}/",
+      "item": "div.bg-surface-bg-default.border.border-surface-fg-decorative.flex.flex-col.h-full.relative.rounded-lg.snap-end li"
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "section.flex.flex-col.relative",
+      "title": "h2@text || @text",
+      "href": "a@href",
+      "poster": "[style*=background]@style~~url\\(['\"]?([^'\")]+)"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}
