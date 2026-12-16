@@ -20,6 +20,26 @@
         "name": "BeyazElma"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
+        "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132373,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Diziyou",
+        "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Diziyou.cs3",
+        "name": "Diziyou"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
         "fileHash": "sha256-44f095aa8b4598dc078f6ea4a0ec6e294ca017d4653e47378f5f1745e806e0f1",
         "apiVersion": 1,
@@ -123,25 +143,5 @@
         "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
         "name": "PATLICANTV"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
-        "fileHash": "sha256-e6b6a4fa1746e58e33ac3837333fabf2e788d9b1512173b82e0d8f3fc5cfa6db",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132313,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "Patl\u0131canTV"
-        ],
-        "tvTypes": [
-            "Live"
-        ],
-        "version": 12001,
-        "internalName": "PatlicanTVBeyazElma",
-        "description": "Patl\u0131can TV \u2022 Beyaz Elma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PatlicanTVBeyazElma.cs3",
-        "name": "PatlicanTVBeyazElma"
     }
 ]
