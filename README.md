@@ -13,12 +13,15 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **AsyaWatch** — https://asyawatch.com
 - **BeyazElma** — https://beyazelma78.com
 - **diziGom** — https://dizigom2.biz
+- **DiziMom** — https://ddizimom.biz
 - **Diziyou** — https://www.diziyou.love
 - **Ddizi** — https://www.ddizi.tel
 - **FilmAtöylesi** — https://infilmizle.com
+- **Film izle Baba** — https://filmizlebabam.live
 - **FilmMakinesi** — https://filmmakinesi.to
 - **İnatTv** — https://inattvhd1.pro
 - **MahsunDizi** — https://mahsundizi10.com
+- **puhutv** — https://puhutv.com
 - **RoketDizi** — https://roketdizi.life
 - **SiyahFilm** — https://siyahfilmizle.vip
 - **PATLICANTV** — https://taraftarium724.tv

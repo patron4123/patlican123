@@ -1,23 +1,26 @@
 {
-  "builtAt": "2026-12-16T13:54:05.735Z",
+  "builtAt": "2026-12-16T14:02:19.821Z",
   "repo": "patron4123/patlican123",
-  "sites": 13,
+  "sites": 16,
   "bundles": 0,
   "cloudstreamModules": [
     "AsyaWatch",
     "BeyazElma",
     "DiziGom",
+    "DiziMom",
     "Diziyou",
     "Ddizi",
     "FilmAtoylesi",
+    "FilmIzleBaba",
     "FilmMakinesi",
     "InatTv",
     "MahsunDizi",
+    "Puhutv",
     "RoketDizi",
     "SiyahFilm",
     "PATLICANTV",
     "Trdiziizle"
   ],
-  "nuvioProviders": 13,
+  "nuvioProviders": 16,
   "errors": []
 }
