@@ -5,6 +5,28 @@
   "author": "PatlıcanTV",
   "scrapers": [
     {
+      "id": "asyawatch",
+      "name": "AsyaWatch",
+      "description": "asyawatch.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/asyawatch.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "beyazelma",
       "name": "BeyazElma",
       "description": "beyazelma78.com — Pêvek ile üretildi",
@@ -158,10 +180,9 @@
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "roketdizi.life — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "version": "12.0.4",
       "author": "PatlıcanTV",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
       "filename": "providers/roketdizi.js",

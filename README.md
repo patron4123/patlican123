@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/patron4123/pat
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
 ## Siteler
+- **AsyaWatch** — https://asyawatch.com
 - **BeyazElma** — https://beyazelma78.com
 - **Diziyou** — https://www.diziyou.love
 - **Ddizi** — https://www.ddizi.tel
