@@ -21,6 +21,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **Film izle Baba** — https://filmizlebabam.live
 - **FilmMakinesi** — https://filmmakinesi.to
 - **İnatTv** — https://inattvhd1.pro
+- **Kanal D** — https://www.kanald.com.tr
 - **MahsunDizi** — https://mahsundizi10.com
 - **puhutv** — https://puhutv.com
 - **RoketDizi** — https://roketdizi.life
