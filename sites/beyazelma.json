@@ -4,9 +4,9 @@
   "name": "BeyazElma",
   "mainUrl": "https://beyazelma78.com",
   "lang": "tr",
-  "types": ["Movie", "Live", "TvSeries"],
+  "types": ["Live"],
   "iconUrl": "",
-  "version": 4,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
