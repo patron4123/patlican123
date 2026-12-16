@@ -48,6 +48,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizigom",
+      "name": "diziGom",
+      "description": "dizigom2.biz — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizigom.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizigom2.biz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "diziyou",
       "name": "Diziyou",
       "description": "diziyou.love — Pêvek ile üretildi",
