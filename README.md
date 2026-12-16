@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 
 ## Siteler
 - **AsyaWatch** — https://asyawatch.com
+- **ATV** — https://www.atv.com.tr
 - **BeyazElma** — https://beyazelma78.com
 - **diziGom** — https://dizigom2.biz
 - **DiziMom** — https://ddizimom.biz

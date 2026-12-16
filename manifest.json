@@ -27,6 +27,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "atv",
+      "name": "ATV",
+      "description": "atv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/atv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "beyazelma",
       "name": "BeyazElma",
       "description": "beyazelma78.com — Pêvek ile üretildi",
