@@ -9,8 +9,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
-## Siteler (7)
+## Siteler (8)
 - BeyazElma — https://beyazelma78.com
+- Diziyou — https://www.diziyou.love
 - FilmAtöylesi — https://infilmizle.com
 - FilmMakinesi — https://filmmakinesi.to
 - İnatTv — https://inattvhd1.pro
