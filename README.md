@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patlican123/builds/manifest.json`
 
-## Siteler (17)
+## Siteler (18)
 - AsyaWatch — https://asyawatch.com
 - ATV — https://www.atv.com.tr
 - BeyazElma — https://beyazelma78.com
@@ -21,6 +21,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FilmAtöylesi — https://infilmizle.com
 - FilmMakinesi — https://filmmakinesi.to
 - İnatTv — https://inattvhd1.pro
+- Kanal D — https://www.kanald.com.tr
 - MahsunDizi — https://mahsundizi10.com
 - PATLICANTV — https://taraftarium724.tv
 - puhutv — https://puhutv.com
