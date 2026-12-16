@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "nowtv",
-  "name": "Nowtv",
+  "name": "Now tv",
   "mainUrl": "https://www.nowtv.com.tr",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/dizi-izle || {mainUrl}/program-izle || {mainUrl}/now-haber || {mainUrl}/yayin-akisi || {mainUrl}/arsiv || {mainUrl}/canli-yayin || {mainUrl}/dizi-arsivi",

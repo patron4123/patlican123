@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "fullhddiziizle",
-  "name": "Full HD Dizi İzle",
+  "name": "FullDiziİzle",
   "mainUrl": "https://fullhddiziizle.com",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["TvSeries", "Movie"],
   "iconUrl": "",
-  "version": 1,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/diziler/ || {mainUrl}/kategori/yerli-dizi/ || {mainUrl}/kategori/dramalar/ || {mainUrl}/kategori/kdrama/",
