@@ -242,11 +242,12 @@
     },
     {
       "id": "fullhddiziizle",
-      "name": "Full HD Dizi İzle",
+      "name": "FullDiziİzle",
       "description": "fullhddiziizle.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.3",
       "author": "PatlıcanTV",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
       "filename": "providers/fullhddiziizle.js",
@@ -350,9 +351,9 @@
     },
     {
       "id": "nowtv",
-      "name": "Nowtv",
+      "name": "Now tv",
       "description": "nowtv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",

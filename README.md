@@ -21,12 +21,13 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **FilmAtöylesi** — https://infilmizle.com
 - **Film izle Baba** — https://filmizlebabam.live
 - **FilmMakinesi** — https://filmmakinesi.to
-- **Full HD Dizi İzle** — https://fullhddiziizle.com
+- **FullDiziİzle** — https://fullhddiziizle.com
 - **İnatTv** — https://inattvhd1.pro
+- **Justin TV** — https://justintvorg1.run
 - **Kanal D** — https://www.kanald.com.tr
 - **KICK** — https://kick.com
 - **MahsunDizi** — https://mahsundizi10.com
-- **Nowtv** — https://www.nowtv.com.tr
+- **Now tv** — https://www.nowtv.com.tr
 - **puhutv** — https://puhutv.com
 - **RoketDizi** — https://roketdizi.life
 - **Show TV** — https://www.showtv.com.tr
