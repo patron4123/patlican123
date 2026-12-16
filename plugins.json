@@ -164,6 +164,27 @@
         "name": "PATLICANTV"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
+        "fileHash": "sha256-43309b0bd4ecfae0cc71059fb6a89c78883f0563d9a4595f23efc5bd563ab4cb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132319,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 12002,
+        "internalName": "RoketDizi",
+        "description": "RoketDizi (roketdizi.life) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RoketDizi.cs3",
+        "name": "RoketDizi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
         "fileHash": "sha256-c767d76f5c92e4736eb7bcb0afd594a07355c3b26cf347c6aa1abea6ce3112e7",
         "apiVersion": 1,
