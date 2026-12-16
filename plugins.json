@@ -225,6 +225,27 @@
         "name": "RoketDizi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=siyahfilmizle.vip&sz=128",
+        "fileHash": "sha256-f9575b842f81336b5408b24879c2b9db0bde1140a4f840e3d2833a5ca1c2b3ae",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 132602,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "SiyahFilm",
+        "description": "SiyahFilm (siyahfilmizle.vip) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/SiyahFilm.cs3",
+        "name": "SiyahFilm"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
         "fileHash": "sha256-c767d76f5c92e4736eb7bcb0afd594a07355c3b26cf347c6aa1abea6ce3112e7",
         "apiVersion": 1,
