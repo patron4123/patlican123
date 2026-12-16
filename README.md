@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 ## Siteler
 - **BeyazElma** — https://beyazelma78.com
 - **Diziyou** — https://www.diziyou.love
+- **Ddizi** — https://www.ddizi.tel
 - **FilmAtöylesi** — https://infilmizle.com
 - **FilmMakinesi** — https://filmmakinesi.to
 - **İnatTv** — https://inattvhd1.pro

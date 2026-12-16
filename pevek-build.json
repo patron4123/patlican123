@@ -1,17 +1,18 @@
 {
-  "builtAt": "2026-12-16T12:47:34.854Z",
+  "builtAt": "2026-12-16T12:51:08.914Z",
   "repo": "patron4123/patlican123",
-  "sites": 7,
+  "sites": 8,
   "bundles": 0,
   "cloudstreamModules": [
     "BeyazElma",
     "Diziyou",
+    "Ddizi",
     "FilmAtoylesi",
     "FilmMakinesi",
     "InatTv",
     "MahsunDizi",
     "PATLICANTV"
   ],
-  "nuvioProviders": 7,
+  "nuvioProviders": 8,
   "errors": []
 }
