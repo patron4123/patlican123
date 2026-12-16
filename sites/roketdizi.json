@@ -4,9 +4,9 @@
   "name": "RoketDizi",
   "mainUrl": "https://roketdizi.life",
   "lang": "tr",
-  "types": ["TvSeries", "Movie"],
+  "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/trend",
