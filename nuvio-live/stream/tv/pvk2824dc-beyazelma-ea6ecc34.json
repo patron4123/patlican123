@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "url": "https://beyazelma78.com/kanal/tabii-spor-3",
+      "name": "Pêvek · BeyazElma",
+      "title": "St. Truidense\nbeyazelma78.com",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "Referer": "https://beyazelma78.com/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

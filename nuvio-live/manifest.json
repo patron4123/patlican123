@@ -1,0 +1,27 @@
+{
+  "id": "pevek.live.patron4123.patlican123",
+  "version": "2026.12.17",
+  "name": "PatlıcanTV Canlı TV",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri — canlı kanallar (akış adresleri düzenli yenilenir) · Pêvek ile yapılmıştır",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "pvk2824dc-"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "pvk2824dc-beyazelma-0",
+      "name": "BeyazElma"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}

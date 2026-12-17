@@ -1,14 +1,14 @@
 {
   "name": "PatlıcanTV",
-  "version": "2026.12.16",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.17",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "PatlıcanTV",
   "scrapers": [
     {
       "id": "asyawatch",
       "name": "AsyaWatch",
-      "description": "asyawatch.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "asyawatch.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -29,8 +29,8 @@
     {
       "id": "atv",
       "name": "ATV",
-      "description": "atv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "atv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -51,8 +51,8 @@
     {
       "id": "beyazelma",
       "name": "BeyazElma",
-      "description": "beyazelma78.com — Pêvek ile üretildi",
-      "version": "12.0.6",
+      "description": "beyazelma78.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.6",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -72,8 +72,8 @@
     {
       "id": "diziboxizle",
       "name": "Dizibox İzle",
-      "description": "diziboxizle.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "diziboxizle.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -93,8 +93,8 @@
     {
       "id": "dizigom",
       "name": "diziGom",
-      "description": "dizigom2.biz — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "dizigom2.biz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -114,8 +114,8 @@
     {
       "id": "dizimom",
       "name": "DiziMom",
-      "description": "ddizimom.biz — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "ddizimom.biz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -135,8 +135,8 @@
     {
       "id": "diziyou",
       "name": "Diziyou",
-      "description": "diziyou.love — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "diziyou.love — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -156,8 +156,8 @@
     {
       "id": "diziyou2",
       "name": "Ddizi",
-      "description": "ddizi.tel — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "description": "ddizi.tel — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.2",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -177,8 +177,8 @@
     {
       "id": "filmatoylesi",
       "name": "FilmAtöylesi",
-      "description": "infilmizle.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "infilmizle.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -199,8 +199,8 @@
     {
       "id": "filmizlebaba",
       "name": "Film izle Baba",
-      "description": "filmizlebabam.live — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "filmizlebabam.live — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -221,8 +221,8 @@
     {
       "id": "filmmakinesi",
       "name": "FilmMakinesi",
-      "description": "filmmakinesi.to — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "filmmakinesi.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -243,8 +243,8 @@
     {
       "id": "fullhddiziizle",
       "name": "FullDiziİzle",
-      "description": "fullhddiziizle.com — Pêvek ile üretildi",
-      "version": "12.0.3",
+      "description": "fullhddiziizle.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.3",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -263,10 +263,32 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "inatbox",
+      "name": "İnat Box",
+      "description": "semver.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.2",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/inatbox.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=semver.org&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "inattv",
       "name": "İnatTv",
-      "description": "inattvhd1.pro — Pêvek ile üretildi",
-      "version": "12.0.4",
+      "description": "inattvhd1.pro — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.4",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -287,8 +309,8 @@
     {
       "id": "kanald",
       "name": "Kanal D",
-      "description": "kanald.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "kanald.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -309,8 +331,8 @@
     {
       "id": "kick",
       "name": "KICK",
-      "description": "kick.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "kick.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -331,8 +353,8 @@
     {
       "id": "mahsundizi",
       "name": "MahsunDizi",
-      "description": "mahsundizi10.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "mahsundizi10.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -352,8 +374,8 @@
     {
       "id": "nowtv",
       "name": "Now tv",
-      "description": "nowtv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "description": "nowtv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.2",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -374,8 +396,8 @@
     {
       "id": "puhutv",
       "name": "puhutv",
-      "description": "puhutv.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "puhutv.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -396,8 +418,8 @@
     {
       "id": "roketdizi",
       "name": "RoketDizi",
-      "description": "roketdizi.life — Pêvek ile üretildi",
-      "version": "12.0.4",
+      "description": "roketdizi.life — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.4",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -417,8 +439,8 @@
     {
       "id": "showtv",
       "name": "Show TV",
-      "description": "showtv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "showtv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -438,8 +460,8 @@
     {
       "id": "siyahfilm",
       "name": "SiyahFilm",
-      "description": "siyahfilmizle.vip — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "siyahfilmizle.vip — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -460,8 +482,8 @@
     {
       "id": "startv",
       "name": "StarTv",
-      "description": "startv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "startv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -482,8 +504,8 @@
     {
       "id": "taraftarium724tv",
       "name": "PATLICANTV",
-      "description": "taraftarium724.tv — Pêvek ile üretildi",
-      "version": "12.0.5",
+      "description": "taraftarium724.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.5",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
@@ -503,8 +525,8 @@
     {
       "id": "trdiziizle",
       "name": "Trdiziizle",
-      "description": "trdiziizle.tv — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "description": "trdiziizle.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.2",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -525,8 +547,8 @@
     {
       "id": "tvdizilertv",
       "name": "TvDiziler.tv",
-      "description": "tvdiziler.tv — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "tvdiziler.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "tv"
