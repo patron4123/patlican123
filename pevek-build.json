@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-17T10:42:16.530Z",
+  "builtAt": "2026-12-17T10:45:33.129Z",
   "repo": "patron4123/patlican123",
-  "sites": 27,
+  "sites": 28,
   "bundles": 0,
   "cloudstreamModules": [
     "AsyaWatch",
@@ -24,6 +24,7 @@
     "MahsunDizi",
     "NowTv",
     "Puhutv",
+    "RecTV",
     "RoketDizi",
     "ShowTV",
     "SiyahFilm",
@@ -32,7 +33,7 @@
     "Trdiziizle",
     "TvDizilerTv"
   ],
-  "nuvioProviders": 26,
+  "nuvioProviders": 27,
   "errors": [],
   "nuvioLive": {
     "written": false,

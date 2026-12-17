@@ -30,6 +30,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **MahsunDizi** — https://mahsundizi10.com
 - **Now tv** — https://www.nowtv.com.tr
 - **puhutv** — https://puhutv.com
+- **RecTV** — https://github.com
 - **RoketDizi** — https://roketdizi.life
 - **Show TV** — https://www.showtv.com.tr
 - **SiyahFilm** — https://siyahfilmizle.vip

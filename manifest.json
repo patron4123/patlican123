@@ -416,6 +416,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "rectv",
+      "name": "RecTV",
+      "description": "github.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/rectv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "roketdizi.life — Pêvek ile üretildi · Pêvek ile yapılmıştır",
