@@ -14,7 +14,7 @@ object Sel {
 
     private val cache = HashMap<String, List<Alt>>()
     private val ATTR_RE = Regex("^[A-Za-z_][A-Za-z0-9_:-]*$")
-    private val URL_ATTRS = setOf("href", "src", "data-src", "data-lazy-src", "data-original", "poster", "data-href", "data-url", "data-link", "data-video", "data-embed")
+    private val URL_ATTRS = setOf("href", "src", "data-src", "data-lazy-src", "data-original", "poster", "data-href", "data-url", "data-link", "data-video", "data-embed", "srcset", "data-srcset", "data-bg", "data-background", "data-wpfc-original-src")
 
     fun parse(expr: String): List<Alt> = synchronized(cache) {
         cache.getOrPut(expr) {
@@ -47,8 +47,19 @@ object Sel {
     fun elements(root: Element, css: String): List<Element> =
         if (css.isBlank()) listOf(root) else runCatching { root.select(css).toList() }.getOrDefault(emptyList())
 
-    fun first(root: Element, expr: String?, baseUrl: String): String? {
+    /**
+     * Motor 27: sayfa <head> içinde <base href> varsa göreli adresler ona göre çözülür (yabancidizi: href="dizi/cia/sezon-1/bolum-1"
+     * ve <base href="https://site/"> ; sayfanın kendi adresine göre çözmek /dizi/cia/sezon-2/dizi/cia/… verirdi).
+     */
+    fun baseOf(root: Element, baseUrl: String): String {
+        val h = root.ownerDocument()?.head()?.selectFirst("base[href]")?.attr("href")?.trim().orEmpty()
+        if (h.isEmpty() || h.startsWith("#")) return baseUrl
+        return absolutize(baseUrl, h).takeIf { it.startsWith("http") } ?: baseUrl
+    }
+
+    fun first(root: Element, expr: String?, baseUrl0: String): String? {
         if (expr.isNullOrBlank()) return null
+        val baseUrl = baseOf(root, baseUrl0)
         for (alt in parse(expr)) {
             for (el in elements(root, alt.css)) {
                 val v = valueOf(el, alt, baseUrl)
@@ -58,11 +69,14 @@ object Sel {
         return null
     }
 
-    fun all(root: Element, expr: String?, baseUrl: String): List<String> {
+    /** [skip] true dönen öğeler (ör. reklam kutusunun içindekiler) atlanır. */
+    fun all(root: Element, expr: String?, baseUrl0: String, skip: ((Element) -> Boolean)? = null): List<String> {
         if (expr.isNullOrBlank()) return emptyList()
+        val baseUrl = baseOf(root, baseUrl0)
         val out = LinkedHashSet<String>()
         for (alt in parse(expr)) {
             for (el in elements(root, alt.css)) {
+                if (skip != null && skip(el)) continue
                 val v = valueOf(el, alt, baseUrl)
                 if (!v.isNullOrBlank()) out += v
             }
@@ -92,11 +106,15 @@ object Sel {
     }
 
     /** Göreli adresi sayfa adresine göre mutlak yapar. */
+    private val NOT_URL = Regex("^(?:mailto|tel|sms|javascript|data|blob|about|whatsapp|intent):", RegexOption.IGNORE_CASE)
+
     fun absolutize(base: String, raw: String): String {
         val v = raw.trim().replace("&amp;", "&")
         if (v.startsWith("http://") || v.startsWith("https://")) return v
         if (v.startsWith("//")) return "https:$v"
-        if (v.startsWith("data:") || v.startsWith("javascript:") || v.startsWith("#")) return v
+        if (v.startsWith("#")) return v
+        // Adres olmayan şemalar siteye yapıştırılmaz
+        if (NOT_URL.containsMatchIn(v)) return ""
         // JS motoruyla birebir aynı, elle yazılmış çözümleme.
         val clean = base.substringBefore('#')
         val origin = Regex("^(https?://[^/?#]+)").find(clean)?.value ?: return v
