@@ -246,27 +246,6 @@
         "name": "FullDiziIzle"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
-        "fileHash": "sha256-517d3cd271b58d7338b3fe760aac1c91ad380486838ec7c76f2e0598141f4c33",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 331181,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Patl\u0131canTV"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28001,
-        "internalName": "InatBox",
-        "description": "\u0130natBox (github.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatBox.cs3",
-        "name": "InatBox"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
         "fileHash": "sha256-e9fd4fca12046087c58c78d57b8d2ad9b6424fd56152a8526398fdf05f318232",
         "apiVersion": 1,
@@ -431,48 +410,6 @@
         "description": "puhutv (puhutv.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Puhutv.cs3",
         "name": "Puhutv"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
-        "fileHash": "sha256-2fdc8f3a40c83ce40e3f6d0fd1cb19f8cff09d8c46b5b14a9c77d2a215b4c35d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 330997,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Patl\u0131canTV"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28001,
-        "internalName": "RecTV",
-        "description": "RecTV (github.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RecTV.cs3",
-        "name": "RecTV"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tizen.org&sz=128",
-        "fileHash": "sha256-25bb8602f28049233d9ae832822f6d67b0294c416b90a697c3c3baa1601d77b3",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 330970,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "Patl\u0131canTV"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28001,
-        "internalName": "RecTV2",
-        "description": "RecTV2 (tizen.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RecTV2.cs3",
-        "name": "RecTV2"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
