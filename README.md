@@ -22,7 +22,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **Film izle Baba** — https://filmizlebabam.live
 - **FilmMakinesi** — https://filmmakinesi.to
 - **FullDiziİzle** — https://fullhddiziizle.com
-- **İnatBox** — https://github.com
 - **İnatTv** — https://inattvhd1.pro
 - **Justin TV** — https://justintvorg1.run
 - **Kanal D** — https://www.kanald.com.tr
@@ -30,8 +29,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **MahsunDizi** — https://mahsundizi10.com
 - **Now tv** — https://www.nowtv.com.tr
 - **puhutv** — https://puhutv.com
-- **RecTV** — https://github.com
-- **RecTV2** — https://www.tizen.org
 - **RoketDizi** — https://roketdizi.life
 - **Show TV** — https://www.showtv.com.tr
 - **SiyahFilm** — https://siyahfilmizle.vip

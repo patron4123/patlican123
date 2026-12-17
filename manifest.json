@@ -263,28 +263,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "inatbox",
-      "name": "İnatBox",
-      "description": "github.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
-      "author": "PatlıcanTV",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/inatbox.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "inattv",
       "name": "İnatTv",
       "description": "inattvhd1.pro — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -406,50 +384,6 @@
       "filename": "providers/puhutv.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "rectv",
-      "name": "RecTV",
-      "description": "github.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
-      "author": "PatlıcanTV",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/rectv.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "rectv2",
-      "name": "RecTV2",
-      "description": "tizen.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
-      "author": "PatlıcanTV",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/rectv2.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=tizen.org&sz=128",
       "contentLanguage": [
         "tr"
       ],
