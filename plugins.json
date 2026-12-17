@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
-        "fileHash": "sha256-4bc0afd8c2be8b7d74dec940d6d34bbe7ddf368df58e7b1c7599cd223f17257a",
+        "fileHash": "sha256-5c90ac8c709f3dfada24f572aacdae813e0a1d3e4d5b8973074d7d8ccbf72a38",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132398,
+        "fileSize": 331224,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14,18 +14,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "AsyaWatch",
-        "description": "AsyaWatch (asyawatch.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "AsyaWatch (asyawatch.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/AsyaWatch.cs3",
         "name": "AsyaWatch"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
-        "fileHash": "sha256-54e565abf02ef3765171cfffd2ba84b3a62d5081cba204113159433812a61fef",
+        "fileHash": "sha256-b11b76635f820ff7302035bca1f574af86d88db71b09d1786fa8a05fc1534c68",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132494,
+        "fileSize": 331351,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -35,18 +35,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "ATV",
-        "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/ATV.cs3",
         "name": "ATV"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
-        "fileHash": "sha256-2ec87e698016d69c38814650cfccda60a7002c47aa28854b3d64d4651245de45",
+        "fileHash": "sha256-a52565d63f56d9d29d4a7d8a8deaf042d89bd0356c7d255a7c734a2aa38ad755",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132385,
+        "fileSize": 331176,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -55,18 +55,18 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 12006,
+        "version": 28006,
         "internalName": "BeyazElma",
-        "description": "BeyazElma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "BeyazElma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/BeyazElma.cs3",
         "name": "BeyazElma"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
-        "fileHash": "sha256-404df960d2a9fdbbaaa0546ec388cb2dd7c98b2d4853412c8ae9b0170313a5d3",
+        "fileHash": "sha256-ac3dcfb921741c60669b947ee9ba2b83db56c6001aee449286428379f007709d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132378,
+        "fileSize": 331177,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -75,18 +75,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 28002,
         "internalName": "Ddizi",
-        "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Ddizi.cs3",
         "name": "Ddizi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
-        "fileHash": "sha256-ec241fa13947ec0cbffe4512c939369b84534ffe54ccdfa3859dbd51d7d93fd3",
+        "fileHash": "sha256-3442b588430d5d17826974b7be50281caef678e32f43790ab7fdab53e993374d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132756,
+        "fileSize": 331643,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -95,18 +95,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "DiziboxIzle",
-        "description": "Dizibox \u0130zle (diziboxizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Dizibox \u0130zle (diziboxizle.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/DiziboxIzle.cs3",
         "name": "DiziboxIzle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom2.biz&sz=128",
-        "fileHash": "sha256-7fa3ad6df9c6b230d546dfdf298c7013c99b5b475f2db1b4852020a2efd60175",
+        "fileHash": "sha256-2785be187f7312da04f87168270c9b329db21bd96f8801ba0456753e03ba63fe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132293,
+        "fileSize": 331092,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -115,18 +115,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "DiziGom",
-        "description": "diziGom (dizigom2.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "diziGom (dizigom2.biz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/DiziGom.cs3",
         "name": "DiziGom"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
-        "fileHash": "sha256-947886c2d0aaef9f66d49b30da8ae4f7867a6f4d84703e831017c8608878594a",
+        "fileHash": "sha256-d53a13546e0cf414b28331a02dd8088507724adde24e1d76a2729799c8ff7b94",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132352,
+        "fileSize": 331212,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -135,18 +135,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "DiziMom",
-        "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/DiziMom.cs3",
         "name": "DiziMom"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
-        "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
+        "fileHash": "sha256-79676d2093bbdaf173afbfceda41f27effd068b3fc9a4182c8d3b034064e7fa7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132373,
+        "fileSize": 331138,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -155,18 +155,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "Diziyou",
-        "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Diziyou.cs3",
         "name": "Diziyou"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
-        "fileHash": "sha256-44f095aa8b4598dc078f6ea4a0ec6e294ca017d4653e47378f5f1745e806e0f1",
+        "fileHash": "sha256-1ac74323b87b5c80e854ac897c1c7836da2696a529cc9d2eb7e7f85cca498a91",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132454,
+        "fileSize": 331326,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -176,18 +176,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "FilmAtoylesi",
-        "description": "FilmAt\u00f6ylesi (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "FilmAt\u00f6ylesi (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmAtoylesi.cs3",
         "name": "FilmAtoylesi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlebabam.live&sz=128",
-        "fileHash": "sha256-5bf9d43e5b8a549e97efe3487b57dc13ef417ee01fa9b9ad648b00c072219afa",
+        "fileHash": "sha256-87694ad8f389713c41fa7195c829f1ecd4f95fcc0a0df99a83ee595350571bbe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132350,
+        "fileSize": 331165,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -197,18 +197,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "FilmIzleBaba",
-        "description": "Film izle Baba (filmizlebabam.live) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Film izle Baba (filmizlebabam.live) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmIzleBaba.cs3",
         "name": "FilmIzleBaba"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-        "fileHash": "sha256-0d6476f2af0e2a1db2fc068052a472604a7257bcd52fcde934b939567f23d36f",
+        "fileHash": "sha256-bf0eee8f0c98d8fe2e0e0f03f237ce408e9aca96aa6ef067a15bcafdf36c3dba",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132737,
+        "fileSize": 331624,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -218,18 +218,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "FilmMakinesi",
-        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhddiziizle.com&sz=128",
-        "fileHash": "sha256-2543fd8c022c717dd4a6c89dcaaa3b619d7804055ddbbb9a68fd8e98c9825d4a",
+        "fileHash": "sha256-b24f0d437f8bad3ed6a826b4ea627912e9b68dcf42dd014091b6295b4924ea52",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132505,
+        "fileSize": 331335,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -239,18 +239,40 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 12003,
+        "version": 28003,
         "internalName": "FullDiziIzle",
-        "description": "FullDizi\u0130zle (fullhddiziizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "FullDizi\u0130zle (fullhddiziizle.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/FullDiziIzle.cs3",
         "name": "FullDiziIzle"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
-        "fileHash": "sha256-71630c92c14b2ba250df15ed018a5e1968fce1ab8d7f03e6a8e080ad8cb0ba2f",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=semver.org&sz=128",
+        "fileHash": "sha256-d12522fc815217b60ed73ca7ef6d47a4dc0855a496f25a11f8cfcc1411ce0811",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132147,
+        "fileSize": 331028,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Live"
+        ],
+        "version": 28002,
+        "internalName": "InatBox",
+        "description": "\u0130nat Box (semver.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatBox.cs3",
+        "name": "InatBox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
+        "fileHash": "sha256-e9fd4fca12046087c58c78d57b8d2ad9b6424fd56152a8526398fdf05f318232",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 331077,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -261,18 +283,18 @@
             "Live",
             "TvSeries"
         ],
-        "version": 12004,
+        "version": 28004,
         "internalName": "InatTv",
-        "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatTv.cs3",
         "name": "InatTv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=justintvorg1.run&sz=128",
-        "fileHash": "sha256-a3d13d4ba4a30fad6339a55775a9fd874af7d842d8928865752f6707bd89dd96",
+        "fileHash": "sha256-37f7535031df4f346b7f8faffc7d60e3737fad70916858f7d424a51afdfb1639",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132144,
+        "fileSize": 330942,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -281,18 +303,18 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "JustinTV",
-        "description": "Justin TV (justintvorg1.run) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Justin TV (justintvorg1.run) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/JustinTV.cs3",
         "name": "JustinTV"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
-        "fileHash": "sha256-bd228aa6f9cb01a34b5eda1cfe137ae4f2ff3250d1d46617f719dfa8d9c9ac55",
+        "fileHash": "sha256-779ec397409056505ecfffbc8417359f6d107f2f75b7ba9c0f6fe654251f253b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132696,
+        "fileSize": 331450,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -302,18 +324,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "KanalD",
-        "description": "Kanal D (kanald.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Kanal D (kanald.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/KanalD.cs3",
         "name": "KanalD"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kick.com&sz=128",
-        "fileHash": "sha256-a52aa03c14d4f59a0e08ee737b6dcbb0827a505df0faa83a28eaf7759090672b",
+        "fileHash": "sha256-e52477b6a7de24860e706eb069e074f2d7c73a463d017ae188d2becbd009650f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132504,
+        "fileSize": 331203,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -323,18 +345,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "KICK",
-        "description": "KICK (kick.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "KICK (kick.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/KICK.cs3",
         "name": "KICK"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
-        "fileHash": "sha256-963e4aa8ebb84e9ddff067c295caa287938a727eff8f1b3097c2f0b3d2a9b148",
+        "fileHash": "sha256-ca6f9f3048a4df2af769abeeaa6d30ca1e9a358185968c50bad9a3159e2e2493",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132430,
+        "fileSize": 331322,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -343,18 +365,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "MahsunDizi",
-        "description": "MahsunDizi (mahsundizi10.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "MahsunDizi (mahsundizi10.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/MahsunDizi.cs3",
         "name": "MahsunDizi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
-        "fileHash": "sha256-6959104aa1e9da458fccc49d496259d39277cd4a7d70614af1b8ff66917c6dcf",
+        "fileHash": "sha256-309d74fd62ea9be3341f6e9813577976b93780d6dba824efbd4e1710a5a88677",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132788,
+        "fileSize": 331635,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -364,18 +386,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 28002,
         "internalName": "NowTv",
-        "description": "Now tv (nowtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Now tv (nowtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/NowTv.cs3",
         "name": "NowTv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
-        "fileHash": "sha256-146f1566678173a920173f8b267c9eb45179833e2252a1e947f9e1003d130e48",
+        "fileHash": "sha256-161ea8f03c219c9f9384d6f99a75905387ef78c8230da7ebfd0abf37885c4593",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132187,
+        "fileSize": 331096,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -384,18 +406,18 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 12005,
+        "version": 28005,
         "internalName": "PATLICANTV",
-        "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/PATLICANTV.cs3",
         "name": "PATLICANTV"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
-        "fileHash": "sha256-80ea4aaa0db9c9aea1d0d6cf9ee5931cb53e628cc78ee732c804189796da750f",
+        "fileHash": "sha256-1ae5e13f14f7f984e6c14897cc0b00dd202e153061a49c1dd4c96ab442da592d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132563,
+        "fileSize": 331368,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -405,18 +427,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "Puhutv",
-        "description": "puhutv (puhutv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "puhutv (puhutv.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Puhutv.cs3",
         "name": "Puhutv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
-        "fileHash": "sha256-fa3daa5dec797db60c9ddf7b764bb53bb402102e7edccd7a2fb5a6d0c29b7e79",
+        "fileHash": "sha256-9b67c85a99c78c1bcb73073dddbd8e714bb3d31348be9965d3eecc6c5190b289",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132330,
+        "fileSize": 331197,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -425,18 +447,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12004,
+        "version": 28004,
         "internalName": "RoketDizi",
-        "description": "RoketDizi (roketdizi.life) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "RoketDizi (roketdizi.life) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RoketDizi.cs3",
         "name": "RoketDizi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=showtv.com.tr&sz=128",
-        "fileHash": "sha256-de69348d83c4b477f540d579d1c70505ec5ab6d6bab01ac5ad0da570830bda65",
+        "fileHash": "sha256-2c7ddb20a7a15c3f092c71c75a370bb09eb1273a42d75d506f722447e1731849",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132721,
+        "fileSize": 331568,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -445,18 +467,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "ShowTV",
-        "description": "Show TV (showtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Show TV (showtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/ShowTV.cs3",
         "name": "ShowTV"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=siyahfilmizle.vip&sz=128",
-        "fileHash": "sha256-f9575b842f81336b5408b24879c2b9db0bde1140a4f840e3d2833a5ca1c2b3ae",
+        "fileHash": "sha256-8d0243dc917d0f2a43f479bd07d2fcfbbd30606b80de08f147cc97dd6a654a8f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132602,
+        "fileSize": 331474,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -466,18 +488,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "SiyahFilm",
-        "description": "SiyahFilm (siyahfilmizle.vip) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "SiyahFilm (siyahfilmizle.vip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/SiyahFilm.cs3",
         "name": "SiyahFilm"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=startv.com.tr&sz=128",
-        "fileHash": "sha256-b5b5052b56e28487f46643320df939b6ef5a1237cd0822757bf20407bc7b27e6",
+        "fileHash": "sha256-048a1b76ee47259a8115fb9c627551de72433a40b4dc9ff6e728e224b8884051",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132487,
+        "fileSize": 331363,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -487,18 +509,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "StarTv",
-        "description": "StarTv (startv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "StarTv (startv.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/StarTv.cs3",
         "name": "StarTv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
-        "fileHash": "sha256-c767d76f5c92e4736eb7bcb0afd594a07355c3b26cf347c6aa1abea6ce3112e7",
+        "fileHash": "sha256-d96c3924624d7d8d9e6451c4ee0530fe972b23168823bb3e9b40887aa7b3f3be",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132387,
+        "fileSize": 331273,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -508,18 +530,18 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 12002,
+        "version": 28002,
         "internalName": "Trdiziizle",
-        "description": "Trdiziizle (trdiziizle.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Trdiziizle (trdiziizle.tv) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/Trdiziizle.cs3",
         "name": "Trdiziizle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=128",
-        "fileHash": "sha256-8da3c3313afb68f766029174b84b200faf20f910a87993c113ea453c7789d213",
+        "fileHash": "sha256-56cfbb39855408f060a3698ebb558bcadc03ef7de91364d2b4e17a4987d58ffe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 132469,
+        "fileSize": 331436,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -528,9 +550,9 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 28001,
         "internalName": "TvDizilerTv",
-        "description": "TvDiziler.tv (tvdiziler.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "TvDiziler.tv (tvdiziler.tv) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/TvDizilerTv.cs3",
         "name": "TvDizilerTv"
     }
