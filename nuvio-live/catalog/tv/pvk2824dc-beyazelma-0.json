@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "pvk2824dc-beyazelma-279ea13a",
-      "type": "tv",
-      "name": "Mardin 1969",
-      "posterShape": "square",
-      "genres": [
-        "Son Eklenenler"
-      ],
-      "poster": "https://beyazelma78.com/logos/med/teams/44751.png"
-    },
-    {
       "id": "pvk2824dc-beyazelma-55b49f76",
       "type": "tv",
       "name": "Universitatea Craiova",
@@ -119,16 +109,6 @@
         "Son Eklenenler"
       ],
       "poster": "https://beyazelma78.com/logos/med/teams/1942.png"
-    },
-    {
-      "id": "pvk2824dc-beyazelma-a2a4db62",
-      "type": "tv",
-      "name": "Ziraat Bankkart",
-      "posterShape": "square",
-      "genres": [
-        "Son Eklenenler"
-      ],
-      "poster": "https://beyazelma78.com/elma-logo.png"
     },
     {
       "id": "pvk2824dc-beyazelma-f67e7920",
