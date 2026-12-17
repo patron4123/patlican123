@@ -263,28 +263,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "inatbox",
-      "name": "İnat Box",
-      "description": "semver.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.2",
-      "author": "PatlıcanTV",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/inatbox.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=semver.org&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "inattv",
       "name": "İnatTv",
       "description": "inattvhd1.pro — Pêvek ile üretildi · Pêvek ile yapılmıştır",
