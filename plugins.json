@@ -433,6 +433,27 @@
         "name": "Puhutv"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+        "fileHash": "sha256-2fdc8f3a40c83ce40e3f6d0fd1cb19f8cff09d8c46b5b14a9c77d2a215b4c35d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patlican123",
+        "fileSize": 330997,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "RecTV",
+        "description": "RecTV (github.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/RecTV.cs3",
+        "name": "RecTV"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
         "fileHash": "sha256-9b67c85a99c78c1bcb73073dddbd8e714bb3d31348be9965d3eecc6c5190b289",
         "apiVersion": 1,
