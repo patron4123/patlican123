@@ -246,28 +246,6 @@
         "name": "FullDiziIzle"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=semver.org&sz=128",
-        "fileHash": "sha256-d12522fc815217b60ed73ca7ef6d47a4dc0855a496f25a11f8cfcc1411ce0811",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/patlican123",
-        "fileSize": 331028,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Patl\u0131canTV"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Live"
-        ],
-        "version": 28002,
-        "internalName": "InatBox",
-        "description": "\u0130nat Box (semver.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/patron4123/patlican123/builds/InatBox.cs3",
-        "name": "InatBox"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
         "fileHash": "sha256-e9fd4fca12046087c58c78d57b8d2ad9b6424fd56152a8526398fdf05f318232",
         "apiVersion": 1,
